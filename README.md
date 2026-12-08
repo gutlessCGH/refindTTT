@@ -40,9 +40,13 @@ Open '/refindTTT/theme.conf' to edit:
 * Selection backgrounds (set alternates to hide text labels or to use color labels)
 * Hidden elements (hints, labels, arrows, and badges are hidden by default but will work if enabled)
 
+**Example**
+![Label Preview](label_unhidden_preview.webp)
+Alternate configuration with 'label' removed from hidden UI elements, and 'selection_small' as 'selection_small_nolabels.png' or 'selection_small_nolabels176.png' to hide small icon labels
+
 There are selection backgrounds for blue, purple, red, teal, or purple labels.  Text can be changed to any color by modifying the selection_big_...png & selection_small_...png files.  Paint over the bottom 50 pixels of the center square in big, the bottom 30 pixels in small.  Painting over the entire squares will also tint selected icon (not very effective for large icons, but will make small function icons all light up in color).  Either way keep the edges transparent.
 
-![Example](previewc.webp)
+![Color Preview](previewc.webp)
 
 ### Setting Custom Icons
 
